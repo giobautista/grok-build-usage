@@ -4,6 +4,16 @@ Raycast widget that shows Grok Build plan usage as circular gauges for **SpaceX 
 
 The card uses the same pools as Grok Build settings. Each gauge shows used percent, the pool name, and the Grok Build cube. A tooltip adds the plan, reset date, and whether the reading is stale.
 
+## Screenshots
+
+A card that is wide enough shows both pools. These readings are from a live Grok Build session.
+
+![Plan Usage showing the SpaceX and Other gauges](media/plan-usage.png)
+
+On a quarter-width card, Raycast shows one pool at a time. Page the card to switch between SpaceX and Other.
+
+![Plan Usage on a narrow card showing the SpaceX gauge](media/plan-usage-compact.png)
+
 ## Features
 
 - Two rings: SpaceX Models and Other Models
